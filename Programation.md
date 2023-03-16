@@ -1,0 +1,1 @@
+Pour rendre le code plus facile a changer sans avoir a trop programmer, j'ai utilisé plusieurs constantes pour rendre le code plus facile a personnaliser ou a changer les ports :0
