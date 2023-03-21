@@ -26,7 +26,7 @@ Ensuite il faut créer une instance de notre panneau a 7 segments pour afficher 
 
 Pour créer une instance du panneau dans le code il faut utiliser un constructeur de Display comme indiqué plus bas.
 `TM1637Display display = TM1637Display(CLK, DIO);`
-Ont crée un TM1937Display nommé display et qui un **CLK** branche dans le port **9** et un **DIO** branche dans le port **10**
+Ont crée un TM1937Display nommé display et qui un **CLK** branché dans le port **9** et un **DIO** branché dans le port **10**
 
 ## Construction des LimitSwitches
 
