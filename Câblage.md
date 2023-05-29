@@ -1,5 +1,5 @@
 1.Brancher les câbles en suivant le schéma si dessous
-(je recommande d'utiliser limage 1.1 car tu va sauver des ports sur ton Arduino)
+(je recommande d'utiliser limage 1.1 ou simplement les souder ensemble, car tu va sauver des ports sur ton Arduino)
 
 ![image](https://user-images.githubusercontent.com/116193668/225720906-363693d0-ebcc-4713-9037-5dcad26fbc59.png)
 
